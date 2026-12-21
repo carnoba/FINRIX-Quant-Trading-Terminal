@@ -153,6 +153,37 @@ Finrix Screenshots:
 
 
 
+## Educational Disclaimer
+
+FINRIX is a quantitative research and educational tool only. It is not financial advice, not an investment recommendation, and does not guarantee returns. Use outputs for research and learning; you are responsible for your own decisions.
+
+## Limitations & Failure Cases
+
+- Macro shocks and regime shifts can invalidate recent patterns and model assumptions.
+- Backtests and forecasts do not fully capture live spread, slippage, fees, liquidity gaps, or execution failures.
+- Data lag, missing feeds, or stale caches can degrade signal quality.
+- Sentiment (FinBERT/RSS) can misread context, sarcasm, or stale headlines.
+- Before relying on outputs, verify data freshness, confirm risk settings, and validate results against out-of-sample periods.
+
+## Data & Model Attribution
+
+- Market data: Yahoo Finance (XAUUSD/OHLCV).
+- Macro data: FRED.
+- Positioning/sentiment context: CFTC and RSS news feeds.
+- Forecast model: PyTorch Temporal Fusion Transformer (TFT).
+- NLP sentiment: FinBERT.
+
+## Reproducibility & Update Disclosure
+
+Quick commands:
+
+```bash
+pip install finrix
+python benchmarks/baseline_eval.py
+```
+
+`FINRIX v1.0.7` is the pre-existing core release referenced by this repository. The `benchmarks/` baseline comparison and these rubric documentation sections are the latest update added on top of that core without modifying core source logic.
+
 ## Future Roadmap
 
 - **Multi-asset expansion** -- Forex pairs, Crypto indices, Equity indices
