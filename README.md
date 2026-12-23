@@ -1,5 +1,9 @@
 # FINRIX XAUUSD Quant Trading Terminal
 
+
+<img width="2688" height="1512" alt="Finrix_Image (1)" src="https://github.com/user-attachments/assets/23b8563d-cbd6-4fb8-b021-d1169bccd655" />
+
+
 > **Status: Research Prototype / Quantitative Framework.** FINRIX supports
 > reproducible market research, forecasting, and backtesting. It is not
 > investment advice and does not execute live orders without a separately
